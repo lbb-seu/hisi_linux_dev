@@ -1,0 +1,32 @@
+{
+  "source_repo": "git@github.com:lbb-seu/haisi.git",
+  "source_commit": "0af1cd1470ef2dd05d65201a6bb6c85be78ea351",
+  "method": "Copy selected tracked files; original history retained in wheelchair/haisi",
+  "files": [
+    {
+      "source_path": "quantization/README.md",
+      "path": "docs/legacy-quantization.md",
+      "sha256": "47c647002962226dbf9d2ae52ac3bfafd5939e38be0607b277730c6f1773435f"
+    },
+    {
+      "source_path": "quantization/requirements.txt",
+      "path": "locks/requirements-legacy.txt",
+      "sha256": "06e11d10a6a9d7a5fd944e59c98667e0259dd3836877ea6c14e80631b1e3994d"
+    },
+    {
+      "source_path": "quantization/smoke_gpu.py",
+      "path": "tests/quantization/smoke_gpu.py",
+      "sha256": "f5aa6917acefebcb73d042214668fad80ec8a26ea8082bee91204a20e3f16596"
+    },
+    {
+      "source_path": "toolchain-check/hello.c",
+      "path": "tests/toolchain/hello.c",
+      "sha256": "84f779c7ed8891e8dc86480e18e9afbffaa4a3907b2605d224ae1747377b366d"
+    },
+    {
+      "source_path": "toolchain-check/hello.cpp",
+      "path": "tests/toolchain/hello.cpp",
+      "sha256": "1342e67709b4d744399bff72f567b5e5575b31bb2a69be742cfabd71cf8dcc10"
+    }
+  ]
+}

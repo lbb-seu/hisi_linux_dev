@@ -1,0 +1,23 @@
+# SDK SVP_NNN_PC_V5.0.2.5 / AMCT 1.4.17, Python 3.10.12.
+# Install torch and torchvision first from the official cu121 wheel index.
+torch==2.1.0+cu121
+torchvision==0.16.0+cu121
+numpy==1.26.2
+protobuf==3.19.0
+onnx==1.12.0
+onnxruntime==1.12.1
+scipy==1.11.4
+scikit-learn==1.0.2
+pyyaml==6.0
+bokeh==2.4.3
+pillow==9.5.0
+setuptools==69.5.1
+wheel==0.41.3
+psutil==5.9.0
+decorator==4.4.0
+cffi==1.15.1
+pathlib2==2.3.7.post1
+sympy==1.12
+pydot==1.4.2
+packaging==23.2
+ninja==1.11.1.4
