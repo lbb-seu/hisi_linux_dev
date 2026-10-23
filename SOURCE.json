@@ -28,5 +28,12 @@
       "path": "tests/toolchain/hello.cpp",
       "sha256": "1342e67709b4d744399bff72f567b5e5575b31bb2a69be742cfabd71cf8dcc10"
     }
-  ]
+  ],
+  "cpu_build_implementation": {
+    "date": "2026-10-24",
+    "status": "New generic build implementation; original migrated file provenance above remains unchanged",
+    "materials": "installers.yaml",
+    "apt": "locks/apt-packages.json",
+    "base_image": "docker.m.daocloud.io/library/ubuntu@sha256:829f6df217bcbae2b371026e81711d1a787c61b2967ad09d015063663ebafbf7"
+  }
 }
