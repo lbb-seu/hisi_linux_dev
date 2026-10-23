@@ -8,7 +8,9 @@ LABEL org.opencontainers.image.title="HiSilicon CPU build environment" \
       io.hisi.target="build"
 COPY locks/apt-debs.sha256 /opt/hisi/environment/apt-debs.sha256
 RUN --mount=type=bind,from=private_inputs,source=debs,target=/materials/debs \
-    cd /materials/debs && sha256sum -c /opt/hisi/environment/apt-debs.sha256 && \
+    cd /materials/debs && \
+    test "$(find . -mindepth 1 -maxdepth 1 | wc -l)" -eq "$(wc -l < /opt/hisi/environment/apt-debs.sha256)" && \
+    sha256sum -c /opt/hisi/environment/apt-debs.sha256 && \
     cd / && DEBIAN_FRONTEND=noninteractive apt-get --no-install-recommends -y install /materials/debs/*.deb && \
     rm -rf /var/lib/apt/lists/* /var/cache/apt/archives/*
 COPY installers.yaml locks/apt-packages.json SOURCE.json /opt/hisi/environment/
