@@ -1,4 +1,4 @@
-FROM ubuntu@sha256:829f6df217bcbae2b371026e81711d1a787c61b2967ad09d015063663ebafbf7 AS build
+FROM ubuntu:22.04 AS build
 ARG SOURCE_REVISION
 ARG INPUTS_SHA256
 LABEL org.opencontainers.image.title="HiSilicon CPU build environment" \
