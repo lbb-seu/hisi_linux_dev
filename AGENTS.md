@@ -1,7 +1,7 @@
 # 海思通用环境开发约定
 
 - 保持工具环境可独立使用，不依赖wheelchair源码、轮椅profile或产品模型。
-- 先阅读README、SOURCE.json和与任务相关的环境/自测记录。CPU build target与独立ARM/MPP自测已实现；quant尚未实现，不能把CPU验证扩展为量化或板端验收。
+- 先阅读README、SOURCE.json和与任务相关的环境/自测记录。CPU build target、quant target与独立ARM/MPP/GPU自测已实现；量化通过不等于板端NPU或业务验收通过。
 - 系统包、厂商安装材料、Conda/pip依赖应有版本及哈希，凭据不进入源码、构建日志或镜像。
 - build与后续quant保持同一Dockerfile定义；本阶段自测验证ARM/MPP链接，固定小模型AMCT→ATC留到量化阶段。
 - 运行测试按改动范围选择；生成镜像后检查层大小、来源标签与输入锁。推送/拉取和备份恢复按当前任务授权执行，本轮镜像仅保留本地待用户决定存放位置。
