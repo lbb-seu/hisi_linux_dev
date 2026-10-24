@@ -10,3 +10,7 @@
 !tests
 !tests/toolchain
 !tests/toolchain/**
+!quant
+!quant/**
+!tests/quant
+!tests/quant/**
