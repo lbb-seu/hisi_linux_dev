@@ -1,0 +1,16 @@
+**
+!Dockerfile
+!installers.yaml
+!SOURCE.json
+!locks
+!locks/apt-debs.sha256
+!locks/apt-packages.json
+!scripts
+!scripts/install-vendor.py
+!tests
+!tests/toolchain
+!tests/toolchain/**
+!quant
+!quant/**
+!tests/quant
+!tests/quant/**

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "target": "build",
+  "platform": "linux/amd64",
+  "base_image": "docker.m.daocloud.io/library/ubuntu@sha256:829f6df217bcbae2b371026e81711d1a787c61b2967ad09d015063663ebafbf7",
+  "vendor_installers": [
+    {
+      "filename": "gcc-20250305-arm-v01c02-linux-musleabi.tgz",
+      "sha256": "a1c21ff28e3e5ac38fa99c27fe7368010c675d092ff434df78c1ed0c4334f5ab",
+      "bytes": 92190806,
+      "source": "Private migration baseline 2026-10-22, camera-host-files.tar / SMP_Linux_GCC_musl.rar (stored payload)",
+      "redistribution": "Private controlled input; complete vendor distribution terms not yet verified"
+    },
+    {
+      "filename": "Hi3516CV610_SDK_V1.0.2.1.tgz",
+      "sha256": "a7230d3605ed13646790e1d4f44590b61d62f2b7b404484dc8b8387fa3a64710",
+      "bytes": 308579858,
+      "source": "Private migration baseline 2026-10-22, camera-host-files.tar / SMP_Linux_GCC_musl.rar (stored payload)",
+      "redistribution": "Private controlled input; complete vendor distribution terms not yet verified"
+    },
+    {
+      "filename": "Hi3516CV610_AIComponent_SDK_V1.0.2.1.tgz",
+      "sha256": "3b186562fb55d63077be56b715abf7ee64aeef559152d4236bfd3aba5229d721",
+      "bytes": 57708184,
+      "source": "Private migration baseline 2026-10-22, camera-host-files.tar / SMP_Linux_GCC_musl.rar (stored payload)",
+      "redistribution": "Private controlled input; complete vendor distribution terms not yet verified"
+    }
+  ],
+  "compiler": {
+    "gcc": "10.3.0",
+    "musl": "1.2.3",
+    "release": "CS71.2.10.5.B002",
+    "path": "/opt/linux/x86-arm/arm-v01c02-linux-musleabi-gcc",
+    "abi_flags": [
+      "-mcpu=cortex-a7",
+      "-mfpu=neon-vfpv4",
+      "-mfloat-abi=softfp"
+    ]
+  },
+  "sdk": {
+    "version": "1.0.2.1",
+    "path": "/opt/hisi/sdk/1.0.2.1",
+    "mpp_build_version": "1.0.0.0.10",
+    "layout": [
+      "include",
+      "lib",
+      "metadata",
+      "licenses",
+      "manifest.json"
+    ],
+    "product_sensor_overlay": false
+  },
+  "apt": {
+    "package_lock": "locks/apt-packages.json",
+    "deb_sha256_lock": "locks/apt-debs.sha256",
+    "cache_policy": "All 93 downloaded debs retained outside Git, hash verified and installed with no network",
+    "package_lock_sha256": "0b16b87b48080fab27e2bf445369d02791b4a4e54a02ccd03464ce106540e00b",
+    "deb_sha256_lock_sha256": "1642012e56c96166483c7864d493f1531c114941e8a612f09aea36128ec72431"
+  },
+  "excluded": [
+    "quant target (not implemented in this phase)",
+    "CUDA",
+    "Conda",
+    "AMCT",
+    "ATC",
+    "product source and dependencies",
+    "models",
+    "sensor overlay"
+  ],
+  "license_note": "Vendor materials stay private. Component notices do not grant a blanket vendor redistribution license."
+}
