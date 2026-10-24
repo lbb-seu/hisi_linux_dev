@@ -7,7 +7,7 @@
 | quant 源码提交 | `97faadf53678a98646d2d5325df49b5590e63b93` |
 | quant 镜像 | `ghcr.io/lbb-seu/hisi_linux_dev@sha256:f3ba6f27f095f867cd56589d8bfa383c7e254c4f28f6d168db2d570b8e3dea02` |
 | 平台 manifest | `sha256:b88ff3c13b0f5db0c4068a00201edc8914d0af71f83cf3cde1ff5b6dea1724ac` |
-| config digest | `sha256:8a0e8fc6a754bc872fae4a5ae64c8c1be0ef0c27122533cdc7da3901babd7c353ef` |
+| config digest | `sha256:8a0e8fc6a754bc872af47614fabd15d85d76bc5f85885ee9a7ba8d6f435e028f` |
 | quant 输入 lock | `5099607b601598902ff0914fb18a8e894da679f5645caf6515362374989e54aa` |
 | 材料 OCI 包 | `ghcr.io/lbb-seu/hisi_linux_dev_quant_materials@sha256:fdbd3447ac8136db49ef9fee739fcecb6da730603f478bbb55268312a0e88e2c` |
 
